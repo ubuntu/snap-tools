@@ -2,6 +2,6 @@
 
 script=$(readlink -f $0)
 dirname=$(dirname $script)
-for snap in oibaf-latest-core22 kisak-fresh-core22 kisak-turtle-core22; do
+for snap in oibaf-latest-core24 kisak-fresh-core24 kisak-turtle-core24; do
   $dirname/snap-rebuild $snap
 done
